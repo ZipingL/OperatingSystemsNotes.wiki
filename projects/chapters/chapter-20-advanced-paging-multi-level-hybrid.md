@@ -18,8 +18,7 @@ SO a VA looks like:
 
 				[Seg | VPN | Offest]
         
-        
- ### Issues
+### Issues
  
  Hybrid approach still has the issue that seg brings, it's not flexible and forces us to pattern the address space in a specific way, leading to wasting memory with a page table if a heap segment is seldom used.
  
