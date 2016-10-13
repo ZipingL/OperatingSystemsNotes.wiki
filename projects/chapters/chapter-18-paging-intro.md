@@ -33,4 +33,4 @@ In this example, say we have virtual address, we get the VPN to index the Page T
 
 A page table must reside in Memory. If we store in disk it would make the OS incredibly slow. For example, if a page table can have 1024 entries, and each entry uses 4 Bytes, the page table would be a size of 4 MB. However, if we have 1000 Processes, that 4 GB of memory being used up just for page tables!
 
-Why not just store 1 Page table in memory at a time, and swap it out? That's too slow, but with multi level paging, we can do this! See [[Chapter 20|projects/chapters/Chapter 20: Advanced Paging (Multi-level, hybrid)]].
+Why not just store 1 Page table in memory at a time, and swap it out? That's too slow, but with multi level paging, we can do this! See [[Chapter 20|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-20-advanced-paging-multi-level-hybrid]].
