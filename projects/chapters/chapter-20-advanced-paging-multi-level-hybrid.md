@@ -28,7 +28,9 @@ Also, it leads to extern frags, page tables can be a varied number amount now.
 
 Not just having a PT Base Reg now, we also have a PD Base Reg.
 
-Think of this as an matrix. There's now a page directory table. Each page directory table entry holds the location of a page table. Thus, it creates now a matrix of pages, rather than just an array of pages from 1 level paging in chapter 18. 
+Think of this as an matrix. There's now a page directory table. Each page directory table entry holds the location of a page table. Thus, it creates now a matrix of page table entries, rather than just an array of pages table entries as seen from the 1 level paging in chapter 18.
+
+Another good example would be an array of string pointers. The array that holds the string pointers is the page directory table. Each string can be thought of as a page table. And each character in that string is a page table entry.
 
 A specific element in this matrix represents a page table entry, thus representing a frame. In contrast to 1 level paging, you need know a row and a column index to access this matrix's element, rather than just needing an array index (a page number). 
 
