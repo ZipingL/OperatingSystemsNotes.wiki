@@ -2,7 +2,7 @@
 
 ## Notes by Chapters
 - [[Chapter 4: Process|projects/chapters/Chapter 4: Process]]
-- [[Chapter 6: Limited Direct Execution|projects/chapters/Chapter 6: Limited Direct Execution]]
+- [[Chapter 6: Limited Direct Execution|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-6-limited-direct-execution]]
 - [[Chapter 7: Scheduling Intro|projects/chapters/Chapter 7: Scheduling Intro]]
 - [[Chapter 8: MLFQ|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-6-limited-direct-execution]]
 - [[Chapter 9: Proportional Scheduling|projects/chapters/Chapter 9: Proportional Scheduling]]
