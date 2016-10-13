@@ -28,11 +28,11 @@ Also, it leads to extern frags, page tables can be a varied number amount now.
 
 Not just having a PT Base Reg now, we also have a PD Base Reg.
 
-Think of this as an matrix. The row is the Page Directory's entry. More specifically, a page directory's entry holds the address pointing to the very first element of that specific row. 
+Think of this as an matrix. There's now a page directory table. Each page directory table entry holds the location of a page table. Thus, it creates now a matrix of pages, rather than just an array of pages from 1 level paging in chapter 18. 
 
-A specific element in this matrix represents a page table entry, thus representing a frame.
+A specific element in this matrix represents a page table entry, thus representing a frame. In contrast to 1 level paging, you need know a row and a column index to access this matrix's element, rather than just needing an array index (a page number). 
 
-So essentially, we can access a specific frame by choosing a specific row or page directory entry, and a specific column or an offset for that specific row.
+So a page directory index thus would specify the row of this matrix, and a page table index specifies the column, thus leading you straight to the page table entry. The virtual address needs to be changed from chapter 18:
 
 				VA: [Page Directory Index | Page Table Index | Offset for specific page/frame ]
 
