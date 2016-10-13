@@ -4,7 +4,7 @@
 - [[Chapter 4: Process|projects/chapters/Chapter 4: Process]]
 - [[Chapter 6: Limited Direct Execution|projects/chapters/Chapter 6: Limited Direct Execution]]
 - [[Chapter 7: Scheduling Intro|projects/chapters/Chapter 7: Scheduling Intro]]
-- [[Chapter 8: MLFQ|projects/chapters/Chapter 8: MLFQ]]
+- [[Chapter 8: MLFQ|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-6-limited-direct-execution]]
 - [[Chapter 9: Proportional Scheduling|projects/chapters/Chapter 9: Proportional Scheduling]]
 - [[Chapter 15: Mechanism - Address Translation|projects/chapters/Chapter 15: Mechanism - Address -Translation]]
 - [[Chapter 16: Segmentation|projects/chapters/Chapter 16: Segmentation]]
