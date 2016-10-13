@@ -8,7 +8,7 @@
 - [[Chapter 9: Proportional Scheduling|projects/chapters/Chapter 9: Proportional Scheduling]]
 - [[Chapter 15: Mechanism - Address Translation|projects/chapters/Chapter 15: Mechanism - Address -Translation]]
 - [[Chapter 16: Segmentation|projects/chapters/Chapter 16: Segmentation]]
-- [[Chapter 18: Paging Intro|projects/chapters/Chapter 18: Paging Intro]]
+- [[Chapter 18: Paging Intro|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-18-paging-intro]]
 - [[Chapter 20: Advanced Paging (Multi-level, hybrid)|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-20-advanced-paging-multi-level-hybrid]]
    
 ## Projects Description
