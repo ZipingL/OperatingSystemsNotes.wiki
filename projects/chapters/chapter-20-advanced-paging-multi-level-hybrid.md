@@ -41,7 +41,7 @@ So essentially, we can access a specific frame by choosing a specific row or pag
 
 PDE entry has:
 - valid bit
-	- at least one page uses that page frame
+	- valid bit is set if the page table that the PDE entry refers to has at least 1 page that is present.
 - page frame number
   - tells us where a page table is
   
@@ -50,6 +50,12 @@ PTE entry still has:
  - protection bit
  - Page Frame Nubmer
    - Tells us where the location of the frame in which the page is stored in.
+
+### Sizing
+
+So a physical address memory space is determined from the PFN. We look into the PTE, and see how many bits is used to represent a page frame number, let's call the number n. So we know there are thus 2^n total frames. Thus, physcal adress space = 2^n *sizeof(frame). Note, sizeof(frame) == sizeof(page). 
+
+So a virtual address memory space is found from looking at the virtual address. The VA tells us the bits needed for the page table index, let's call this n. So a page table thus has 2^n entries. Thus, 2^n entries times sizeof(page) will tell us how big the virtual address space is, for just one page directory entry. The VA tells us the bits needed for the frame directory index, let's call this n. So a page directory thus has 2^n entries. Thus, there are 2^n page tables. Thus, total virtual address memory space is (2^n) * (2^n) * sizeof(page). 
    
 ## More than 2 levels
 
