@@ -120,7 +120,6 @@ So while the main thread is waiting, the child thread now goes into start_proces
 
 Once UPA finishes, the main thread will close itself too, and thus the OS will then shutdown, note the -q argument from step 4. The main thread, which runs the crude shell code from init.c, is not created with process_execute (which uses thread_create) like the thread for running UPA was. Thus, any sort of initialization that you do for your thread/process implementation will also have to be done for the main thread as well. The main thread uses thread_init from threads.c to initialize itself. For example, both in thread_create and thread_init, you will find the same code used to initialize a process's file table linked list and child list.
 
-Please read the page, Project 2: Implementation Details, to start reading about how project 2 was implemented.
 
 ## Differences between a process, a thread, and a user program.
 
