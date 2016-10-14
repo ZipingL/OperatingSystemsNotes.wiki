@@ -30,8 +30,11 @@ For example, Main.c contains:
 UPA, or User Program A, would then be compiled and run by the user. The user would probably do this through the shell and type:
 
 Let's label this command A:
+
     $ gcc -o UPA main.c
+
 Let's label this command B:
+
     $ ./UPA
 
 In pintos, we must do things a bit differently if you want to run this program on your pintos OS. The difference here is we actually get to see what goes on in an Operating System when the user types the two above commands. However, this is also another difference. We can't really run gcc on pintos (I'll explain why a bit later). We will have to get by with just loading up the already compiled program, the executable binary file, on to the pintos filesystem disk. So basically we are just running command B, since before we even boot up the OS we made sure to load up the binary file. 
