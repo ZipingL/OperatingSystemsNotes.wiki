@@ -32,8 +32,14 @@ The OS would then probably get a system call: create(), which calls filesys_crea
     
 Any of the above commands would create file A in the root directory. Thus, filesys_create() needs to parse the filepath correctly and check if it exists.
 
-Then as it does:
-1) It then allocates an inode sector from the bitmap. 2) It then adds the file's entry, containing which sector it is at and the string name of it, to the directory as specified by the path of the file. 3) Then it will allocate any sectors for the actual file data. Since file size is zero, no sectors will be allocated for the data. Note, 4), how it closed the directory which had the new file, at the end of the creation process. This is important, since close either deletes a file, or it closes it. By closing, meaning it saves the file's data that was read and manipulated on memory, into the the file disk memory, thus updating the file on the disk, more on this later. Note, directory.c/h is written for you, since it calls inode_write/inode_create. Inode_write, and inode_create, along with other functions in inode.c, needs to be changed of course.
+Then the filesys_create() does 4 things:
+1) It allocates an inode sector from the bitmap. 
+
+2) It then adds the file's entry, containing which sector it is at and the string name of it, to the directory as specified by the path of the file. 
+
+3) Then it will allocate any sectors for the actual file data. Since file size is zero, no sectors will be allocated for the data. 
+
+4) Note, how it closed the directory which had the new file, at the end of the creation process. This is important, since close either deletes a file, or it closes it. By closing, meaning it saves the file's data that was read and manipulated on memory, into the the file disk memory, thus updating the file on the disk, more on this later. Note, directory.c/h is written for you, since it calls inode_write/inode_create. Inode_write, and inode_create, along with other functions in inode.c, needs to be changed of course.
 
                 filesys_create("/A", 0) {
                     char file_name[2] = {'A', 0};
