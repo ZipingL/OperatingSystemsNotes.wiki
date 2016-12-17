@@ -116,7 +116,7 @@ Pintos tests whether or not the contents of the file disk memory are correct aft
 
 The Tar program basically goes through all the directories and files in filesystem disk starting from the root directory and copies the contents into a file it creates. The newly created archive file thus can grow to become quite large.
 
-### Plan
+## Our Plan of Attack
 
 - Implement Directories
 - Implement Growth: indirect blocks
