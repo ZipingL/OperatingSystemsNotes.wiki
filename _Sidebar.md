@@ -1,8 +1,8 @@
 # Table of Contents
 
 ## Projects
-- [[Projects 2: User Programs|https://github.com/ZipingL/OperatingSystemsNotes/wiki/Pintos-Project-User-Programs]]
-
+- [[Pintos Userprog|https://github.com/ZipingL/OperatingSystemsNotes/wiki/Pintos-Project-User-Programs]]
+- [[Pintos Filesys |https://github.com/ZipingL/OperatingSystemsNotes/wiki/Project-Pintos-Filesys]]
 ## Notes for Chapters
 - [[Chapter 4: Process|projects/chapters/Chapter 4: Process]]
 - [[Chapter 6: Limited Direct Execution|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-6-limited-direct-execution]]
