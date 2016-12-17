@@ -85,7 +85,7 @@ Process_execute then will call thread_create from thread.c to actually create th
     int proces_execute("UPA")
     {
 	    tid_t tid = thread_create(); // create the thread
-	    sema_down(); // wait for the child to finish setting itself up for running UPA
+	    wait_for_child_done_signal(); // wait for the child to finish setting itself up for running UPA
 	    if(child couldn't set itself up)
 		    return -1;
 		return tid;
@@ -97,7 +97,7 @@ So while the main thread is waiting, the child thread now goes into start_proces
 	{
 		boolean status = load("UPA"); // load the UPA binary file, or executable file, into the thread's allocated memory from disk, in order to run the program, then setup any other things such as the stack.
 		
-		sema_down(); // notify parent that it has finished setting itself up, thus the parent knows to stop waiting
+		send_child_done_signal_to_parent(); // notify parent that it has finished setting itself up, thus the parent knows to stop waiting
 		
 		if(status != true);
 			exit(-1); // the child thread will exit if the load function failed
