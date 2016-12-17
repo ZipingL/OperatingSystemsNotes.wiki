@@ -1,6 +1,3 @@
-----------
-Disclaimer: This wiki may not be entirely accurate. This is just my understanding, which may or may not be correct.
-
 # Project 2: Userprograms
 
 For project 2, we had to implement processes and system calls. This page will discuss how it was implemented, and what project 2 exactly entails. After you read this, you should have a good idea one what project 2 was about. 
