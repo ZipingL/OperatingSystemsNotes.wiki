@@ -2,6 +2,7 @@
 
 ## Projects
 - [[Pintos Userprog|https://github.com/ZipingL/OperatingSystemsNotes/wiki/Pintos-Project-User-Programs]]
+- [[Pintos VM      |https://github.com/ZipingL/OperatingSystemsNotes/wiki/Project-Pintos-VM-(virtual-memory)]]
 - [[Pintos Filesys |https://github.com/ZipingL/OperatingSystemsNotes/wiki/Project-Pintos-Filesys]]
 
 ## Notes for Chapters
