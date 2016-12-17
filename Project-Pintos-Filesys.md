@@ -92,13 +92,14 @@ Now say that I call write to file A. Normally, this would fail, since I would be
 
 Since we are implementing indirect and dbl_indirect blocks, any code utilizing inode metadata would need to be changed to acknowledge indirect and dbl_indirect data blocks, not just direct.
 
-### Terms
+## Terms
 
-#### Bitmap
-Keeps tracks of which sectors are being used for both the inode and data blocks. A block is just one sector.The root dir is at sector 1. The bitmap is at sector 0. Thus, you can signify no sector with the number 0, as the bitmap is at sector 0. free_map_allocate() allocates sectors based on the bitmap.
+### Bitmap
+Keeps tracks of which sectors are being used for both the inode and data blocks. A block is just one sector.The root dir is at sector 1. The bitmap is at sector 0. Thus, you can signify an invalid sector number with the number 0, as the bitmap is at sector 0. free_map_allocate() allocates sectors based on the bitmap.
 
-#### Sectors and Blocks
-This is just a number that maps to a block. This number is then further changed by block_read/block_write, by adding another constant to the sector number to get to the fs_device (filesystem memory) sector number. Think of it as a partiion, where all the file data and directory data goes into. Note how block_read/block_write take in "fs_device" as a parameter.
+### Sectors and Blocks
+This is just a number that maps to a block. This number is then further changed by block_read/block_write, by adding another constant to the sector number to get to the fs_device (filesystem memory) sector number. Think of it as a partiion, where all the file data and directory data goes into. Note how block_read/block_write take in "fs_device" as a parameter. A block contains either an inode or data. 
 
-#### Inode and Inode Disk
-Inode is the inode on the memory. Inode_disk is the inode on the file disk memory. Inode can be any size as its in memory, inode_disk can only be 512 bytes large as it sits in one block in the filesystem disk memory. Both need to be correctly updated to insure they match each other at the required occasations, and not match at the accepatble occasations as noted in the standford doc.
+### Inode and Inode Disk
+Recall an inode holds metadata for a file or directory, including where the data blocks are located.
+Inode is the inode on the memory. Inode_disk is the inode on the file disk memory. Inode can be any size as its in memory, inode_disk can only be 512 bytes large as it sits in one block in the filesystem disk memory. Both need to be correctly updated to insure they match each other at the required occasations, and not match at the accepatble occasations as noted in the standford doc. 
