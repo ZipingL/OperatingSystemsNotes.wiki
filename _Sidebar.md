@@ -12,6 +12,6 @@
 - [[Chapter 20: Advanced Paging (Multi-level, hybrid)|https://github.com/ZipingL/OperatingSystemsNotes/wiki/chapter-20-advanced-paging-multi-level-hybrid]]
    
 ## Projects Description
-- [[Projects 2: User Programs|https://github.com/ZipingL/OperatingSystemsNotes/wiki/project-2-user-programs]]
+- [[Projects 2: User Programs|https://github.com/ZipingL/OperatingSystemsNotes/wiki/pintos-user-programs]]
 
 Disclaimer: These are my OS notes. These articles are written from the point of my own understanding, which may or may not be correct.
