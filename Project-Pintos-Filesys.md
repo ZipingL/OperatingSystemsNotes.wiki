@@ -118,6 +118,6 @@ The Tar program basically goes through all the directories and files in filesyst
 
 ### Plan
 
-Implement Directories
-Implement Growth: indirect blocks
-Implement Growth: dbl_indirect blocks
+- Implement Directories
+- Implement Growth: indirect blocks
+- Implement Growth: dbl_indirect blocks
