@@ -25,9 +25,9 @@ Fyi, pintos uses the same bitmap for its inode and data blocks, which makes thin
 
 ### Under the hood
 The OS would then probably get a system call: create(), which calls filesys_create(). 
-    create("./A", 0);
-    create("A", 0);
-    create("/A", 0);
+                create("./A", 0);
+                create("A", 0);
+                create("/A", 0);
     
 Any of the above commands would create file A in the root directory. Thus, filesys_create() needs to parse the filepath correctly and check if it exists.
 
