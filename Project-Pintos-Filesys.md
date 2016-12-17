@@ -24,7 +24,8 @@ Fyi, pintos uses the same bitmap for its inode and data blocks, which makes thin
 |  0 | 1 | 2  | 3  |4   | 5  | 6  | 7  | 8  | 9  | 10  |11   |12   |13   | 14  |
 
 ### Under the hood
-The OS would then probably get a system call: create(), which calls filesys_create(). 
+The OS would then probably get a system call: create(), which calls filesys_create():
+
                 create("./A", 0);
                 create("A", 0);
                 create("/A", 0);
