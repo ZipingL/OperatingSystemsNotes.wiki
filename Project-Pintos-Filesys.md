@@ -118,6 +118,10 @@ The Tar program basically goes through all the directories and files in filesyst
 
 ## Our Plan of Attack
 
-- Implement Directories
-- Implement Growth: indirect blocks
-- Implement Growth: dbl_indirect blocks
+- Implement Directories (key file filesys.c)
+  - All directory tests passing only
+- Implement Growth: indirect blocks (key file inode.c)
+  - All growth/directory tests passing only
+  - Some persistence tests passing
+- Implement Growth: dbl_indirect blocks (key file inode.c)
+  - All persistence tests passing
