@@ -7,7 +7,7 @@ For project 2, we had to implement processes and system calls. This page will di
 
 I'm assuming you've read the pintos [project 2 documentation from the  Stanford Website](https://web.stanford.edu/class/cs140/projects/pintos/pintos_3.html). If not, read it or somethings in this page won't make sense to you. You don't have to understand all the stanford documentation, just at least read through it. If you find it too hard to understand, but fortunately you can also find powerpoints online that professors have made that documents this project as well, such as [this one](www.scs.stanford.edu/10wi-cs140/labs/10wi-proj2.pdf), although it won't be nearly as detailed, however, like powerpoints usually do, it will contain more visual aids.   
 
-## Introduction: The lifecycle of a user process/thread.
+## Introduction: A Scenario
 
 Before I talk about the project 2 code, I think it would be a good idea to talk about the life cycle of a user process/thread/program. You can think of a process, a thread, or a user program as representing the same thing for pintos. Keep in mind that they really shouldn't be thought of as this way, but for the sake of making this document easier to write, I'll talk of them as if they are. I'll be sure to point out their differences where applicable though.
 
