@@ -2,9 +2,9 @@
 
 ## Projects
 - [[Pintos Userprog|https://github.com/ZipingL/OperatingSystemsNotes/wiki/Pintos-Project-User-Programs]]
+- [[Pintos Filesys |https://github.com/ZipingL/OperatingSystemsNotes/wiki/Project-Pintos-Filesys]]
 - [[Pintos VM      |https://github.com//OperatingSystemsNotes/wiki/Project-Pintos-VM-(virtual-memory)]]
 - [[Pintos Threads |https://github.com//OperatingSystemsNotes/wiki/Pintos-Threads]]
-- [[Pintos Filesys |https://github.com/ZipingL/OperatingSystemsNotes/wiki/Project-Pintos-Filesys]]
 
 ## Notes for Chapters
 - [[Chapter 4: Process|projects/chapters/Chapter 4: Process]]
