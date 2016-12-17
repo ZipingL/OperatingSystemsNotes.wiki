@@ -115,3 +115,9 @@ Inode is the inode on the memory. Inode_disk is the inode on the file disk memor
 Pintos tests whether or not the contents of the file disk memory are correct after the OS is shutdown. As noted in the stanford doc, directories and growth need to be implemented to pass these tests since the tar program which is ran to archive the filesystem uses all growth/directory features. This created archive is then compared with the solution.
 
 The Tar program basically goes through all the directories and files in filesystem disk starting from the root directory and copies the contents into a file it creates. The newly created archive file thus can grow to become quite large.
+
+### Plan
+
+Implement Directories
+Implement Growth: indirect blocks
+Implement Growth: dbl_indirect blocks
